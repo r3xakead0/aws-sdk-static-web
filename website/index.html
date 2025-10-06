@@ -11,14 +11,13 @@
     <header>
       <h1>Arquitectura Web Estática en AWS</h1>
       <p>
-        Descubre cómo Amazon S3, Amazon CloudFront y Amazon Route 53 colaboran para
-        entregar una experiencia web rápida y confiable.
+        Descubre cómo los servicios S3, CloudFront, Certificate Manager y Route 53 de AWS colaboran para entregar una experiencia web rápida y confiable.
       </p>
     </header>
 
     <main>
       <section class="service" data-service="s3">
-        <h2>Amazon S3</h2>
+        <h2>S3</h2>
         <p>
           Amazon Simple Storage Service (S3) es un almacenamiento de objetos
           altamente escalable que te permite guardar archivos estáticos (HTML,
@@ -35,7 +34,7 @@
       </section>
 
       <section class="service" data-service="cloudfront">
-        <h2>Amazon CloudFront</h2>
+        <h2>CloudFront</h2>
         <p>
           CloudFront es la red de entrega de contenido (CDN) de AWS. Cachea tu
           contenido en ubicaciones perimetrales alrededor del mundo para reducir
@@ -52,7 +51,7 @@
       </section>
 
       <section class="service" data-service="route53">
-        <h2>Amazon Route 53</h2>
+        <h2>Route 53</h2>
         <p>
           Route 53 es el servicio de DNS escalable y altamente disponible de AWS.
           Te permite dirigir el tráfico de tu dominio a la distribución de
@@ -62,6 +61,19 @@
           <li>Soporte para zonas hospedadas públicas y privadas.</li>
           <li>Health checks y políticas de enrutamiento avanzadas.</li>
           <li>Integración directa con CloudFront para alias y zonas alojadas.</li>
+        </ul>
+      </section>
+
+      <section class="service" data-service="acm">
+        <h2>Certificate Manager</h2>
+        <p>
+          Amazon Certificate Manager (ACM) gestiona certificados TLS/SSL para proteger tu sitio con HTTPS sin
+          necesidad de administrar claves manualmente.
+        </p>
+        <ul>
+          <li>Emite y renueva certificados automáticamente mediante validación por DNS o correo electrónico.</li>
+          <li>Se integra con CloudFront para asociar certificados a tus distribuciones globales.</li>
+          <li>No tiene costo adicional por certificados públicos administrados por ACM.</li>
         </ul>
       </section>
     </main>
