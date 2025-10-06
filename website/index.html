@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arquitectura Web Estática en AWS</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Arquitectura Web Estática en AWS</h1>
+      <p>
+        Descubre cómo Amazon S3, Amazon CloudFront y Amazon Route 53 colaboran para
+        entregar una experiencia web rápida y confiable.
+      </p>
+    </header>
+
+    <main>
+      <section class="service" data-service="s3">
+        <h2>Amazon S3</h2>
+        <p>
+          Amazon Simple Storage Service (S3) es un almacenamiento de objetos
+          altamente escalable que te permite guardar archivos estáticos (HTML,
+          CSS, JavaScript, imágenes y más) para tu sitio web.
+        </p>
+        <ul>
+          <li>99.999999999% de durabilidad para tus objetos.</li>
+          <li>Control de acceso granular mediante políticas y ACL.</li>
+          <li>
+            Integración nativa con servicios de despliegue y automatización como
+            AWS CDK, CloudFormation o herramientas de CI/CD.
+          </li>
+        </ul>
+      </section>
+
+      <section class="service" data-service="cloudfront">
+        <h2>Amazon CloudFront</h2>
+        <p>
+          CloudFront es la red de entrega de contenido (CDN) de AWS. Cachea tu
+          contenido en ubicaciones perimetrales alrededor del mundo para reducir
+          la latencia y mejorar la experiencia de tus usuarios.
+        </p>
+        <ul>
+          <li>Distribución global con cientos de edge locations.</li>
+          <li>Compatibilidad con certificados TLS administrados por ACM.</li>
+          <li>
+            Reglas de comportamiento y funciones en el edge para personalizar la
+            entrega de contenido.
+          </li>
+        </ul>
+      </section>
+
+      <section class="service" data-service="route53">
+        <h2>Amazon Route 53</h2>
+        <p>
+          Route 53 es el servicio de DNS escalable y altamente disponible de AWS.
+          Te permite dirigir el tráfico de tu dominio a la distribución de
+          CloudFront que sirve tu sitio estático.
+        </p>
+        <ul>
+          <li>Soporte para zonas hospedadas públicas y privadas.</li>
+          <li>Health checks y políticas de enrutamiento avanzadas.</li>
+          <li>Integración directa con CloudFront para alias y zonas alojadas.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <button id="architecture-btn">Mostrar arquitectura</button>
+      <p id="architecture-text" aria-live="polite"></p>
+    </footer>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,92 @@
+:root {
+  --primary: #1f2937;
+  --accent: #2563eb;
+  --background: #f9fafb;
+  --text: #374151;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+  padding: 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  color: var(--primary);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+main {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto 2rem;
+}
+
+.service {
+  background: white;
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(31, 41, 55, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service h2 {
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.service ul {
+  margin-top: 0.75rem;
+  padding-left: 1.25rem;
+}
+
+.service:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(37, 99, 235, 0.18);
+}
+
+footer {
+  text-align: center;
+}
+
+#architecture-btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+#architecture-btn:hover {
+  background: #1d4ed8;
+}
+
+#architecture-text {
+  margin-top: 1rem;
+  font-weight: 600;
+}
