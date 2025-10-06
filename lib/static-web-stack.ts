@@ -101,7 +101,7 @@ export class StaticWebStack extends cdk.Stack {
     (apexRecord.node.defaultChild as route53.CfnRecordSet).cfnOptions.condition = isApexDomain;
 
     const notApexCondition = new cdk.CfnCondition(this, 'IsNotApexDomain', {
-      expression: cdk.Fn.conditionNot(isApexDomain.expression),
+      expression: cdk.Fn.conditionNot(isApexDomain.expression!),
     });
 
     const subdomainRecord = new route53.ARecord(this, 'SubdomainAliasRecord', {
