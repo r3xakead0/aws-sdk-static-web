@@ -1,15 +1,36 @@
 document.addEventListener('DOMContentLoaded', () => {
   const button = document.getElementById('architecture-btn');
   const output = document.getElementById('architecture-text');
+  const modal = document.getElementById('architecture-modal');
+  const closeModalBtn = document.getElementById('close-architecture-modal');
 
-  const architecture = [
-    '1. El código estático se almacena en un bucket de Amazon S3 con hosting de sitio web activado.',
-    '2. Certificate Manager emite un certificado TLS para asegurar el dominio.',
-    '3. CloudFront toma el bucket como origen y distribuye el contenido con baja latencia.',
-    '4. Route 53 dirige el dominio personalizado hacia la distribución de CloudFront mediante un registro alias.'
-  ];
+  const openModal = () => {
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    modal.focus();
+  };
+
+  const closeModal = () => {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    button.focus();
+  };
 
   button.addEventListener('click', () => {
-    output.textContent = architecture.join(' ');
+    openModal();
+  });
+
+  closeModalBtn.addEventListener('click', closeModal);
+
+  modal.addEventListener('click', (event) => {
+    if (event.target === modal) {
+      closeModal();
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && modal.classList.contains('open')) {
+      closeModal();
+    }
   });
 });

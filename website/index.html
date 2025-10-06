@@ -65,9 +65,9 @@
       </section>
 
       <section class="service" data-service="acm">
-        <h2>Certificate Manager</h2>
+        <h2>AWS Certificate Manager</h2>
         <p>
-          Amazon Certificate Manager (ACM) gestiona certificados TLS/SSL para proteger tu sitio con HTTPS sin
+          AWS Certificate Manager (ACM) gestiona certificados TLS/SSL para proteger tu sitio con HTTPS sin
           necesidad de administrar claves manualmente.
         </p>
         <ul>
@@ -76,12 +76,39 @@
           <li>No tiene costo adicional por certificados públicos administrados por ACM.</li>
         </ul>
       </section>
-    </main>
 
     <footer>
-      <button id="architecture-btn">Mostrar arquitectura</button>
+      <button id="architecture-btn">Mostrar Diagrama de Arquitectura</button>
       <p id="architecture-text" aria-live="polite"></p>
     </footer>
+
+    <div
+      class="modal"
+      id="architecture-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+      tabindex="-1"
+    >
+      <div class="modal-content">
+        <header class="modal-header">
+          <h2 id="modal-title">Arquitectura de la solución</h2>
+          <button type="button" class="modal-close" id="close-architecture-modal" aria-label="Cerrar modal">
+            ×
+          </button>
+        </header>
+        <figure>
+          <img
+            src="assets/architecture.svg"
+            alt="Diagrama: usuarios consultan Route 53, CloudFront distribuye contenido desde un bucket S3 protegido por ACM."
+          />
+          <figcaption>
+            Usuarios → Route 53 → CloudFront → S3, con certificados provistos por AWS Certificate Manager.
+          </figcaption>
+        </figure>
+      </div>
+    </div>
 
     <script src="assets/app.js"></script>
   </body>
